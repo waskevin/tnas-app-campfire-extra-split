@@ -1,0 +1,21 @@
+{
+  "base_id": "campfire-extra-tnas",
+  "version": "1.0.0",
+  "records": [
+    {
+      "platform": "aarch64",
+      "app_id": "campfire-extra-tnas-arm64",
+      "path": "campfire-extra-tnas_aarch64_1.0.0.tar.gz",
+      "sha256": "e38e7928965a55a89b51123886289810fdefdfde2cffd77cf578a7679cf962e5"
+    },
+    {
+      "platform": "x86_64",
+      "app_id": "campfire-extra-tnas-x86_64",
+      "path": "campfire-extra-tnas_x86_64_1.0.0.tar.gz",
+      "sha256": "810b18a999a68f81ecb950e62bd330ce11d7f4f6e58d279696ba706610f79d8e"
+    }
+  ],
+  "status": "offline_split_package_prepared",
+  "source_archives_untouched": true,
+  "terramaster_submission": false
+}
